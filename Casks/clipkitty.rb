@@ -1,8 +1,8 @@
 cask "clipkitty" do
-  version "1.13.1532"
-  sha256 "0b9d631413a557c25fa46fb4df83a353a26b8bbc79ade42967f20efc2e2bb214"
+  version "1.13.1547"
+  sha256 "d4cfee5153b9726b89147934f413d368ac8b645306e8cf4701e0092a01abbcfa"
 
-  url "https://github.com/jul-sh/clipkitty/releases/download/v1.13.1532/ClipKitty.dmg"
+  url "https://github.com/jul-sh/clipkitty/releases/download/v1.13.1547/ClipKitty.dmg"
   name "ClipKitty"
   desc "Clipboard history manager with instant fuzzy search"
   homepage "https://github.com/jul-sh/clipkitty"
